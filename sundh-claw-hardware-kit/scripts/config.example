@@ -1,9 +1,0 @@
-# /etc/claw/config
-# SUNDH CLAW 设备配置文件
-# 修改后重新运行 claw-init.sh 生效
-
-# 设备唯一标识（在网站注册时填写的设备号）
-DEVICE_ID=my-device-001
-
-# 你的 LLMAPIRouter 服务器地址
-SERVER_URL=http://43.143.142.232:18081

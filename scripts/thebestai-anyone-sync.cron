@@ -1,0 +1,1 @@
+*/10 * * * * root cd /opt/new-api && /usr/bin/python3 /opt/new-api/sync_anyone_models.py >> /opt/new-api/logs/anyone-model-sync.log 2>&1
